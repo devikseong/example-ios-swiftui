@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Workspace
+   version = "1.0">
+   <Group
+      location = "group:SwiftStoryBoard"
+      name = "SwiftStoryBoard">
+      <Group
+         location = "group:SwiftStoryBoard"
+         name = "SwiftStoryBoard">
+         <FileSystemSynchronizedGroup
+            location = "group:LottieFiles"
+            name = "LottieFiles">
+         </FileSystemSynchronizedGroup>
+         <FileSystemSynchronizedGroup
+            location = "group:SwiftUIView"
+            name = "SwiftUIView">
+         </FileSystemSynchronizedGroup>
+         <FileSystemSynchronizedGroup
+            location = "group:Base"
+            name = "Base">
+         </FileSystemSynchronizedGroup>
+         <FileRef
+            location = "group:ViewController.swift">
+         </FileRef>
+         <FileRef
+            location = "group:Assets.xcassets">
+         </FileRef>
+         <Group
+            location = "group:Base.lproj"
+            name = "Base.lproj">
+            <FileRef
+               location = "group:LaunchScreen.storyboard">
+            </FileRef>
+            <FileRef
+               location = "group:Main.storyboard">
+            </FileRef>
+         </Group>
+         <FileRef
+            location = "group:AppDelegate.swift">
+         </FileRef>
+         <FileRef
+            location = "group:Info.plist">
+         </FileRef>
+         <FileRef
+            location = "group:SceneDelegate.swift">
+         </FileRef>
+      </Group>
+      <Group
+         location = "group:SwiftStoryBoardUITests"
+         name = "SwiftStoryBoardUITests">
+         <FileRef
+            location = "group:SwiftStoryBoardUITests.swift">
+         </FileRef>
+         <FileRef
+            location = "group:SwiftStoryBoardUITestsLaunchTests.swift">
+         </FileRef>
+      </Group>
+      <FileRef
+         location = "group:SwiftStoryBoard.xcodeproj">
+      </FileRef>
+      <Group
+         location = "group:SwiftStoryBoardTests"
+         name = "SwiftStoryBoardTests">
+         <FileRef
+            location = "group:SwiftStoryBoardTests.swift">
+         </FileRef>
+      </Group>
+   </Group>
+</Workspace>
